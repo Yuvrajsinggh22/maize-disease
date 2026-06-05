@@ -1,0 +1,48 @@
+# ──────────────────────────────────────────────────────────
+# Maize Disease Detection – Project Configuration
+# ──────────────────────────────────────────────────────────
+
+project:
+  name: maize-disease-detection
+  seed: 42
+  device: auto  # auto | cpu | cuda
+
+data:
+  data_dir: dataset/processed
+  img_size: 224
+  batch_size: 32
+  num_workers: 4
+  classes:
+    - common_rust
+    - gray_leaf_spot
+    - healthy
+    - northern_leaf_blight
+
+training:
+  epochs: 50
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  optimizer: adam
+  scheduler: cosine
+  early_stopping_patience: 10
+
+condconvit:
+  embed_dim: 768
+  depth: 6
+  num_heads: 8
+  patch_size: 16
+  mlp_ratio: 4.0
+
+c3gan:
+  latent_dim: 128
+  epochs: 200
+  learning_rate: 0.0002
+  beta1: 0.5
+  beta2: 0.999
+  num_synthetic_per_class: 500
+
+paths:
+  models_dir: models
+  results_dir: results
+  synthetic_dir: synthetic_data/c3gan_generated
+  gradcam_dir: gradcam_outputs
