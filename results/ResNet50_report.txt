@@ -1,0 +1,12 @@
+Report — ResNet50
+=======================================================
+                      precision    recall  f1-score   support
+
+         common rust     0.7857    1.0000    0.8800        11
+      gray leaf spot     1.0000    0.8750    0.9333         8
+             healthy     1.0000    0.8182    0.9000        11
+northern leaf blight     1.0000    1.0000    1.0000        11
+
+            accuracy                         0.9268        41
+           macro avg     0.9464    0.9233    0.9283        41
+        weighted avg     0.9425    0.9268    0.9280        41
