@@ -1,0 +1,12 @@
+Report — MobileNetV2
+=======================================================
+                      precision    recall  f1-score   support
+
+         common rust     0.7333    1.0000    0.8462        11
+      gray leaf spot     1.0000    0.6250    0.7692         8
+             healthy     1.0000    0.7273    0.8421        11
+northern leaf blight     0.8462    1.0000    0.9167        11
+
+            accuracy                         0.8537        41
+           macro avg     0.8949    0.8381    0.8435        41
+        weighted avg     0.8872    0.8537    0.8490        41
