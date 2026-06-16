@@ -1,0 +1,14 @@
+Report — DenseNet121
+Test Accuracy: 95.35%
+Test F1 Score: 95.30%
+=======================================================
+                      precision    recall  f1-score   support
+
+         common rust     0.9231    1.0000    0.9600        12
+      gray leaf spot     1.0000    0.9000    0.9474        10
+             healthy     0.9091    1.0000    0.9524        10
+northern leaf blight     1.0000    0.9091    0.9524        11
+
+            accuracy                         0.9535        43
+           macro avg     0.9580    0.9523    0.9530        43
+        weighted avg     0.9574    0.9535    0.9533        43

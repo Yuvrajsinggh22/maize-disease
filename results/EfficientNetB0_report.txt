@@ -1,0 +1,14 @@
+Report — EfficientNetB0
+Test Accuracy: 88.37%
+Test F1 Score: 87.93%
+=======================================================
+                      precision    recall  f1-score   support
+
+         common rust     0.9231    1.0000    0.9600        12
+      gray leaf spot     0.9000    0.9000    0.9000        10
+             healthy     0.8000    0.8000    0.8000        10
+northern leaf blight     0.9000    0.8182    0.8571        11
+
+            accuracy                         0.8837        43
+           macro avg     0.8808    0.8795    0.8793        43
+        weighted avg     0.8832    0.8837    0.8825        43
