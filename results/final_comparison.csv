@@ -1,0 +1,7 @@
+Model,Test Acc(%),Test F1(%),Notes
+MobileNetV2,85.37,84.35,Baseline
+EfficientNetB0,88.37,87.93,Baseline
+ResNet50,92.68,92.83,Baseline
+DenseNet121,95.35,95.3,Baseline
+CondConViT,90.7,90.02,Without C3GAN
+CondConViT+C3GAN,88.37,88.11,With C3GAN

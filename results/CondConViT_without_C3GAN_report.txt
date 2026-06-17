@@ -1,0 +1,14 @@
+Report — CondConViT_without_C3GAN
+Test Accuracy: 90.70%
+Test F1 Score: 90.02%
+=======================================================
+                      precision    recall  f1-score   support
+
+         common rust     0.9231    1.0000    0.9600        12
+      gray leaf spot     0.8889    0.8000    0.8421        10
+             healthy     0.8889    0.8000    0.8421        10
+northern leaf blight     0.9167    1.0000    0.9565        11
+
+            accuracy                         0.9070        43
+           macro avg     0.9044    0.9000    0.9002        43
+        weighted avg     0.9055    0.9070    0.9043        43
