@@ -30,6 +30,9 @@ dataset/processed/test/
 models/**/*.pth
 synthetic_data/c3gan_generated/**/*.png
 synthetic_data/c3gan_generated/**/*.jpg
+dataset/augmented/
+dataset/augmented_train/
+results/c3gan/samples/
 
 # ── OS ─────────────────────────────────────
 .DS_Store
