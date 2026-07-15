@@ -1,0 +1,11 @@
+{
+  "run_name": "augmented",
+  "data_dir": "dataset/augmented",
+  "best_val_acc": 0.9354838709677419,
+  "test_accuracy": 0.765625,
+  "test_precision": 0.7706461918016194,
+  "test_recall": 0.765625,
+  "test_f1": 0.7655597059796171,
+  "total_epochs": 28,
+  "total_params": 4501606
+}

@@ -1,0 +1,11 @@
+{
+  "run_name": "real_only",
+  "data_dir": "dataset/processed",
+  "best_val_acc": 0.9354838709677419,
+  "test_accuracy": 0.828125,
+  "test_precision": 0.8242541006787331,
+  "test_recall": 0.828125,
+  "test_f1": 0.8250189830330961,
+  "total_epochs": 23,
+  "total_params": 4501606
+}

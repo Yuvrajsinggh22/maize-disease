@@ -1,0 +1,16 @@
+Run: real_only
+Data: dataset/processed
+Best Val Acc: 0.9355
+Test Accuracy: 0.8281
+Test F1: 0.8250
+
+                      precision    recall  f1-score   support
+
+         common_rust       0.94      0.94      0.94        18
+      gray_leaf_spot       0.69      0.60      0.64        15
+             healthy       0.75      0.80      0.77        15
+northern_leaf_blight       0.88      0.94      0.91        16
+
+            accuracy                           0.83        64
+           macro avg       0.82      0.82      0.82        64
+        weighted avg       0.82      0.83      0.83        64
