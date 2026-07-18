@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maize Disease Detection</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="background-mesh">
+        <div class="mesh-blob blob-1"></div>
+        <div class="mesh-blob blob-2"></div>
+        <div class="mesh-blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1>Maize Disease Diagnostics</h1>
+            <p>Upload a leaf image to detect diseases instantly using our advanced AI model.</p>
+        </header>
+
+        <div class="glass-panel main-panel">
+            <div class="upload-section">
+                <form id="upload-form">
+                    <div class="upload-dropzone" id="dropzone">
+                        <input type="file" id="file-input" name="file" accept="image/jpeg, image/png, image/jpg" hidden>
+                        <div class="upload-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                        </div>
+                        <h3>Drag & drop an image here</h3>
+                        <p>or</p>
+                        <button type="button" class="btn-primary" id="browse-btn">Browse Files</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="preview-section hidden" id="preview-section">
+                <div class="image-container">
+                    <img id="image-preview" src="#" alt="Image Preview">
+                    <button type="button" class="btn-icon" id="clear-btn" aria-label="Clear image">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="actions">
+                    <button type="button" class="btn-primary btn-analyze" id="analyze-btn">
+                        <span>Analyze Leaf</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div class="loading-overlay hidden" id="loading-overlay">
+                <div class="spinner"></div>
+                <p>Analyzing with CondConViT...</p>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section hidden" id="results-section">
+                <h2>Analysis Result</h2>
+                <div class="result-card">
+                    <div class="result-item">
+                        <span class="label">Prediction</span>
+                        <span class="value" id="prediction-text">Healthy</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="label">Confidence</span>
+                        <div class="confidence-bar-container">
+                            <div class="confidence-bar" id="confidence-bar" style="width: 0%"></div>
+                        </div>
+                        <span class="value confidence-val" id="confidence-text">0%</span>
+                    </div>
+                </div>
+                <button type="button" class="btn-secondary mt-3" id="reset-btn">Analyze Another Image</button>
+            </div>
+            
+            <!-- Error Alert -->
+            <div class="error-alert hidden" id="error-alert">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <span id="error-message">An error occurred.</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
